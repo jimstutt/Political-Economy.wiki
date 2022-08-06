@@ -17,11 +17,13 @@
 5/ Louis Althusser, Ideological State Apparatuses in For Marx, 1969
 
 "THESIS 1: ideology represents the imaginary relationship of individuals to their real conditions of existence."
- 
-6/ Ian Steedman, New Left Review
 
-7/ Anthony Cutler, Barry Hindess, Paul Hirst and Athar Hussein, Marx's Capital and Capitalism Today, Volume One, 1977 (extracts) 
-[CutHinHirHus1077.md](https://github.com/jimstutt/Political-Economy/files/9274556/CutHinHirHus1077.md)
+"THESIS 2: ideology has a material existence."
 
+"all ideology hails or interpellates concrete individuals as concrete subjects by the functioning of the category of the subject."
+
+6/ Ian Steedman, [Value, Price and Profit](https://newleftreview.org/issues/i90/articles/ian-steedman-value-price-and-profit), New Left Review, 1976
+
+7/ Anthony Cutler, Barry Hindess, Paul Hirst and Athar Hussein, Marx's Capital and Capitalism Today, Volume One, 1977 (extracts)
 
 "Marxism currently has no adequate theory of monetary forms, financial capitalist institutions... and the forms of organisations of large-scale industrial capitalist enterprises and the types of economic calculation they undertake.", p.2
