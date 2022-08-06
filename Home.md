@@ -40,4 +40,4 @@ NB. "concrete" here doesn't mean sand and cement; it means as a particular indiv
 
 12/ Simon Wren-Lewis's blog, [mainlymacro](https://mainlymacro.blogspot.com/)
 
-13/ Danny Blanchflower's [blog](https://davidblanchflower.com/)
+13/ Danny Blanchflower on [Twitter](https://twitter.com/D_Blanchflower)
