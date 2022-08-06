@@ -6,3 +6,8 @@ Welcome to the Political-Economy wiki!
 2/ Stuart Hall, The Great Moving Right Show, Marxism Today 1979
 [Hall1979.pdf](https://github.com/jimstutt/Political-Economy/files/9274431/Hall1979.pdf)
 
+3/ Eric Hobsbawm, The Forward March of Labour Revisited, Marxism Today 19
+[EHobsFMRevisited.pdf](https://github.com/jimstutt/Political-Economy/files/9274445/EHobsFMRevisited.pdf)
+
+
+
