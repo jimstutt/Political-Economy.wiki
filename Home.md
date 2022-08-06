@@ -14,3 +14,14 @@
 
 "The global crisis heralds the end of free-market fundamentalism. But alas,... New Labour has failed to break with neo-liberalism."
 
+5/ Louis Althusser, Ideological State Apparatuses in For Marx, 1969
+
+"THESIS 1: ideology represents the imaginary relationship of individuals to their real conditions of existence."
+ 
+6/ Ian Steedman, New Left Review
+
+7/ Anthony Cutler, Barry Hindess, Paul Hirst and Athar Hussein, Marx's Capital and Capitalism Today, Volume One, 1977 (extracts) 
+[CutHinHirHus1077.md](https://github.com/jimstutt/Political-Economy/files/9274556/CutHinHirHus1077.md)
+
+
+"Marxism currently has no adequate theory of monetary forms, financial capitalist institutions... and the forms of organisations of large-scale industrial capitalist enterprises and the types of economic calculation they undertake.", p.2
