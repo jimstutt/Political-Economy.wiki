@@ -22,9 +22,13 @@
 
 "all ideology hails or interpellates concrete individuals as concrete subjects by the functioning of the category of the subject."
 
+NB. "concrete" here doesn't mean sand and cement; it means as a particular individual and subject in a particular context.
+
 6/ Antonio Gramsci, Prison Notebooks, 1929-1935
 
-7/ Ian Steedman, [Value, Price and Profit](), New Left Review, March-April 1975
+7/ Boehm-Bawerk, [Karl Marx and the Close of his System](https://www.marxists.org/subject/economy/authors/bohm/index.htm), 1898 
+
+7/ Ian Steedman, [Value, Price and Profit](), New Left Review I/90, March-April 1975
 
 8/ Anthony Cutler, Barry Hindess, Paul Hirst and Athar Hussein, Marx's Capital and Capitalism Today, Volume One, 1977 (extracts)
 
