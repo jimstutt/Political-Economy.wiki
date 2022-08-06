@@ -1,4 +1,4 @@
-*Political Economy Papers*
+*Political Economy Papers - a sort of chronological cheat sheet of texts from Marxism to Associationalism*
 
 1/ Eric Hobsbawn, The Forward March of Labour Halted, Marxism Today, 1978
 [EHobsFMLHalt.pdf](https://github.com/jimstutt/Political-Economy/files/9274426/EHobsFMLHalt.pdf)
@@ -22,8 +22,10 @@
 
 "all ideology hails or interpellates concrete individuals as concrete subjects by the functioning of the category of the subject."
 
-6/ Ian Steedman, [Value, Price and Profit](https://newleftreview.org/issues/i90/articles/ian-steedman-value-price-and-profit), New Left Review, 1976
+6/ Antonio Gramsci, Prison Notebooks, 1929-1935
 
-7/ Anthony Cutler, Barry Hindess, Paul Hirst and Athar Hussein, Marx's Capital and Capitalism Today, Volume One, 1977 (extracts)
+7/ Ian Steedman, [Value, Price and Profit](), New Left Review, March-April 1975
+
+8/ Anthony Cutler, Barry Hindess, Paul Hirst and Athar Hussein, Marx's Capital and Capitalism Today, Volume One, 1977 (extracts)
 
 "Marxism currently has no adequate theory of monetary forms, financial capitalist institutions... and the forms of organisations of large-scale industrial capitalist enterprises and the types of economic calculation they undertake.", p.2
