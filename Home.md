@@ -38,3 +38,6 @@ NB. "concrete" here doesn't mean sand and cement; it means as a particular indiv
 
 11/ eds. Paul Hirst and Veit Bader, [Associative Democracy: The Real Third Way](https://www.amazon.co.uk/Associative-Democracy-Real-Third-Way/dp/0714682187/ref=sr_1_2?crid=3CKJ2XCJX9NCM&keywords=associative+democracy&qid=1659775401&sprefix=associative+democracy%2Caps%2C92&sr=8-2&asin=0714682187&revisionId=&format=4&depth=1), 2001
 
+12/ Simon Wren-Lewis, [mainlymacro](https://mainlymacro.blogspot.com/)
+
+13/ [Danny Blanchflower](https://davidblanchflower.com/)
