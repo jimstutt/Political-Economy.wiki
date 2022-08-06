@@ -26,6 +26,8 @@ NB. "concrete" here doesn't mean sand and cement; it means as a particular indiv
 
 6/ Antonio Gramsci, Prison Notebooks, 1929-1935
 
+7/ wikipedia, [Post-structuralism](https://en.wikipedia.org/wiki/Post-structuralism)
+
 7/ Boehm-Bawerk, [Karl Marx and the Close of his System](https://www.marxists.org/subject/economy/authors/bohm/index.htm), 1898 
 
 8/ Ian Steedman, [Value, Price and Profit](), New Left Review I/90, March-April 1975
