@@ -41,3 +41,6 @@ NB. "concrete" here doesn't mean sand and cement; it means as a particular indiv
 12/ Simon Wren-Lewis's blog, [mainlymacro](https://mainlymacro.blogspot.com/)
 
 13/ Danny Blanchflower on [Twitter](https://twitter.com/D_Blanchflower)
+
+14/ Richard Grayson: "New Labour especially had been scarred by the actions of the Left in the 1980s which gave the media all the excuses it needed to present Labour as unelectable."
+
