@@ -14,7 +14,7 @@
 
 "The global crisis heralds the end of free-market fundamentalism. But alas,... New Labour has failed to break with neo-liberalism."
 
-5/ Louis Althusser, Ideological State Apparatuses in For Marx, 1969
+5/ Louis Althusser, Ideology and Ideological State Apparatuses in For Marx, 1969
 
 "THESIS 1: ideology represents the imaginary relationship of individuals to their real conditions of existence."
 
