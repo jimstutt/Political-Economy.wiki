@@ -30,7 +30,7 @@ NB. "concrete" here doesn't mean sand and cement; it means as a particular indiv
 
 8/ Boehm-Bawerk, [Karl Marx and the Close of his System](https://www.marxists.org/subject/economy/authors/bohm/index.htm), 1898 
 
-9/ Ian Steedman, [Value, Price and Profit](), New Left Review I/90, March-April 1975
+9/ Ian Steedman, [Value, Price and Profit](https://newleftreview.org/issues/i90/articles/ian-steedman-value-price-and-profit), New Left Review I/90, March-April 1975
 
 10/ Anthony Cutler, Barry Hindess, Paul Hirst and Athar Hussein, Marx's Capital and Capitalism Today, Volume One, 1977 (extracts)
 
